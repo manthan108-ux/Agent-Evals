@@ -132,8 +132,4 @@ docker compose up --build
 - The sample agents do not call live booking, order, refund, payment, or availability systems. Their unsupported actions are represented in the traces and expected-behaviour key.
 - The current report is a harness result, not a model-quality benchmark. Improving the agents and broadening semantic matching are future work.
 
-## Interview summary
 
-The short explanation is: “I separated validated contracts, services, persistence, and the dashboard so an agent change can be tested without changing the evaluator. Every run has an execution trace and every score has rule-level evidence. SQLite keeps the demo reproducible, while the interfaces leave room for another database or LLM provider later.”
-
-No contributor or tool account is represented in this repository; commits should use the project owner's Git identity.
