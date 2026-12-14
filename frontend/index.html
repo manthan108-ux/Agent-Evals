@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101828" />
+    <title>A17 — Agent Evals & Assurance Harness</title>
+    <link rel="stylesheet" href="/dashboard/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand-lockup">
+          <div class="brand-mark">A17</div>
+          <div>
+            <div class="brand-name">Agent Evals</div>
+            <div class="brand-subtitle">Assurance Harness</div>
+          </div>
+        </div>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="#/" data-nav="overview"><span class="nav-icon">⌂</span>Overview</a>
+          <a href="#/evaluations" data-nav="evaluations"><span class="nav-icon">✓</span>Evaluations</a>
+          <a href="#/executions" data-nav="executions"><span class="nav-icon">◌</span>Executions</a>
+          <a href="#/test-cases" data-nav="test-cases"><span class="nav-icon">▣</span>Test cases</a>
+          <a href="#/comparison" data-nav="comparison"><span class="nav-icon">⇄</span>Version comparison</a>
+          <a href="#/regressions" data-nav="regressions"><span class="nav-icon">↘</span>Regression reports</a>
+          <a href="#/batches" data-nav="batches"><span class="nav-icon">▤</span>Batch evaluations</a>
+          <a href="#/flaky-tests" data-nav="flaky-tests"><span class="nav-icon">≈</span>Flaky tests</a>
+          <a href="#/failure-analysis" data-nav="failure-analysis"><span class="nav-icon">!</span>Failure analysis</a>
+        </nav>
+        <div class="sidebar-footer">
+          <div class="status-dot"></div>
+          <div><strong>Local workspace</strong><span>API connected</span></div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation">☰</button>
+          <div class="breadcrumb" id="breadcrumb">Overview <span>/</span> Assurance overview</div>
+          <div class="topbar-actions">
+            <span class="environment-pill"><span class="status-dot"></span>Development</span>
+            <button class="icon-button" id="refresh-button" title="Refresh data" aria-label="Refresh data">↻</button>
+          </div>
+        </header>
+
+        <div id="app" class="page-container">
+          <div class="loading-state"><div class="spinner"></div><p>Loading assurance data…</p></div>
+        </div>
+      </main>
+    </div>
+    <div id="toast" class="toast" role="status"></div>
+    <script src="/dashboard/app.js" defer></script>
+  </body>
+</html>

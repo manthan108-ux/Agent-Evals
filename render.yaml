@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: a17-agent-evals
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python scripts/init_demo.py --db "$A17_DATABASE_URL" && uvicorn --app-dir src a17_harness.main:app --host 0.0.0.0 --port "$PORT"
+    healthCheckPath: /health
+    envVars:
+      - key: A17_ENVIRONMENT
+        value: production
+      - key: A17_LOG_LEVEL
+        value: INFO
+      - key: A17_DATABASE_URL
+        value: sqlite:////tmp/a17.db
+      - key: A17_PUBLIC_WRITE_TOKEN
+        sync: false
+      - key: A17_LLM_PROVIDER
+        value: none

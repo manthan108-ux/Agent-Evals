@@ -1,0 +1,35 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.env
+data/*.db
+data/*.db-*
+# Environment and secrets
+.env.*
+!.env.example
+
+# Python environments
+venv/
+
+# SQLite databases anywhere in the project
+*.sqlite
+*.sqlite3
+*.db
+*.db-*
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+.env.local
+.env.production
